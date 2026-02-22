@@ -21,9 +21,10 @@ Spoken Languages: English (Native), Hebrew (Intermediate), Spanish (Intermediate
 
 
 💼 Experience
-Cypris AI | Software Engineering Intern
 
-🚀 Projects
+🚀 Projects at Columbia
+
+
 
 
 📫 Let's Connect!
